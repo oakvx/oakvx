@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="oakvx — Gabriele Lucia. I make websites, software and graphics. They usually work first try. Usually.">
+<title>oakvx — Gabriele Lucia. I make websites, software and graphics. They usually work first try. Usually.</title>
+<style>
+
+.k{font:500 15px 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace;fill:#E8E6E1;opacity:.55;letter-spacing:.12em}
+.big{font:300 230px Fraunces, Georgia, 'Times New Roman', serif;fill:#E8E6E1;letter-spacing:-.04em}
+.l{opacity:0;animation:up .9s cubic-bezier(.16,1,.3,1) forwards}
+.dot{fill:#E5243B;animation:up .9s .7s cubic-bezier(.16,1,.3,1) forwards,beat 2.4s 1.8s ease-in-out infinite}
+.line{stroke:#E8E6E1;stroke-opacity:.14}
+.bar{fill:#E5243B;transform-origin:60px 0;transform:scaleX(0);animation:grow 1.2s .5s cubic-bezier(.65,0,.35,1) forwards}
+.claim{font:400 30px Fraunces, Georgia, 'Times New Roman', serif;fill:#E8E6E1;opacity:0;animation:fade 1s 1.1s forwards}
+.it{font-style:italic;fill:#FF5A68}
+.sub{font:400 17px Archivo, 'Helvetica Neue', Arial, sans-serif;fill:#E8E6E1;opacity:0;animation:fade 1s 1.5s forwards}
+.cur{fill:#E5243B;animation:blink 1s steps(1) infinite}
+.tick{animation:fade 1s 2s both}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+@keyframes beat{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes fade{from{opacity:0}to{opacity:.8}}
+@keyframes blink{50%{opacity:0}}
+.dot{transform-box:fill-box;transform-origin:center}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect width="1200" height="520" fill="#050505"/>
+
+<line class="line" x1="60" y1="70" x2="1140" y2="70"/>
+<text class="k" x="60" y="52">00 — SVILUPPO · DESIGN · REVERSE ENGINEERING</text>
+<text class="k" x="1140" y="52" text-anchor="end">SASSUOLO · 44.54°N</text>
+<text class="big" x="48" y="300"><tspan class="l" style="animation-delay:0.15s">o</tspan><tspan class="l" style="animation-delay:0.24s">a</tspan><tspan class="l" style="animation-delay:0.33s">k</tspan><tspan class="l" style="animation-delay:0.42s">v</tspan><tspan class="l" style="animation-delay:0.51s">x</tspan><tspan class="l dot" style="animation-delay:.7s">.</tspan></text>
+<rect class="bar" x="60" y="338" width="240" height="4"/>
+<text class="claim" x="60" y="400">Faccio siti, software e grafica. Di solito funzionano al primo colpo. <tspan class="it">Di solito.</tspan></text>
+<text class="sub" x="60" y="446">Gabriele Lucia · Ingegneria Informatica @ UNIMORE · developer &amp; graphic designer</text>
+<line class="line" x1="60" y1="480" x2="1140" y2="480"/>
+<g class="tick"><text class="k" x="60" y="505">↓ scorri</text><rect class="cur" x="1128" y="492" width="12" height="16"/></g>
+
+</svg>

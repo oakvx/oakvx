@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Toolbox: HTML · CSS · JavaScript · React · TypeScript · Node.js · PHP · C17 · Python · PostgreSQL · MySQL · T-SQL · Docker · Ollama · Ghidra · Canvas 2D · WebCodecs · Git · ">
+<title>Toolbox: HTML · CSS · JavaScript · React · TypeScript · Node.js · PHP · C17 · Python · PostgreSQL · MySQL · T-SQL · Docker · Ollama · Ghidra · Canvas 2D · WebCodecs · Git · </title>
+<style>
+
+.t{font:400 italic 30px Fraunces, Georgia, 'Times New Roman', serif;fill:#E8E6E1}
+.g{animation:m 40s linear infinite}
+.ln{stroke:#E8E6E1;stroke-opacity:.14}
+@keyframes m{to{transform:translateX(-50%)}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect width="1200" height="64" fill="#050505"/>
+<line class="ln" x1="0" y1="1" x2="1200" y2="1"/><line class="ln" x1="0" y1="63" x2="1200" y2="63"/><g class="g"><text class="t" x="0" y="42">HTML · CSS · JavaScript · React · TypeScript · Node.js · PHP · C17 · Python · PostgreSQL · MySQL · T-SQL · Docker · Ollama · Ghidra · Canvas 2D · WebCodecs · Git · HTML · CSS · JavaScript · React · TypeScript · Node.js · PHP · C17 · Python · PostgreSQL · MySQL · T-SQL · Docker · Ollama · Ghidra · Canvas 2D · WebCodecs · Git · <tspan fill="#E5243B">●</tspan></text></g>
+</svg>

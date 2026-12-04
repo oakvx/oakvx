@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Got a project, a job or a weird idea? Write to me.">
+<title>Got a project, a job or a weird idea? Write to me.</title>
+<style>
+
+.k{font:400 15px 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace;fill:#E8E6E1;opacity:.55;letter-spacing:.1em}
+.t{font:300 76px Fraunces, Georgia, 'Times New Roman', serif;fill:#E8E6E1;letter-spacing:-.03em}
+.it{font-style:italic;fill:#FF5A68}
+.r{animation:r 1s cubic-bezier(.16,1,.3,1) both}
+.ar{fill:#E5243B;animation:n 1.6s ease-in-out infinite}
+.ln{stroke:#E8E6E1;stroke-opacity:.14}
+@keyframes r{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes n{50%{transform:translateX(12px)}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect width="1200" height="300" fill="#050505"/>
+
+<line class="ln" x1="60" y1="40" x2="1140" y2="40"/>
+<text class="k" x="60" y="80">(VI) CONTATTI</text>
+<g class="r"><text class="t" x="56" y="170">Un progetto, un lavoro</text>
+<text class="t" x="56" y="250">o un’idea <tspan class="it">strana?</tspan></text></g>
+<g class="ar"><text class="t" x="1080" y="250" fill="#E5243B">→</text></g>
+
+</svg>
