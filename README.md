@@ -24,7 +24,7 @@
 <sub>Ultimi push · aggiornato in automatico da Actions</sub>
 
 <!-- RECENT:START -->
-- [`oakvx.github.io`](https://github.com/oakvx/oakvx.github.io) · updated 2026-12-03
+- [`oakvx.github.io`](https://github.com/oakvx/oakvx.github.io) · updated 2026-12-04
 - [`yag`](https://github.com/oakvx/yag) · updated 2026-12-01
 - [`synkris`](https://github.com/oakvx/synkris) · updated 2026-11-30
 - [`chi-non-ricambia`](https://github.com/oakvx/chi-non-ricambia) · updated 2026-11-29
