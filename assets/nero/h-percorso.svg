@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Percorso">
+<title>Percorso</title>
+<style>
+
+.n{font:400 italic 22px Fraunces, Georgia, 'Times New Roman', serif;fill:#FF5A68}
+.t{font:400 54px Fraunces, Georgia, 'Times New Roman', serif;fill:#E8E6E1;letter-spacing:-.02em}
+.note{font:400 15px 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace;fill:#E8E6E1;opacity:.55;letter-spacing:.06em}
+.ln{stroke:#E8E6E1;stroke-opacity:.14}
+.u{fill:#E5243B;transform:scaleX(0);transform-origin:0 0;animation:g 1.1s .2s cubic-bezier(.65,0,.35,1) forwards}
+.r{animation:r .9s cubic-bezier(.16,1,.3,1) both}
+@keyframes g{to{transform:scaleX(1)}}
+@keyframes r{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect width="1200" height="120" fill="#050505"/>
+
+<line class="ln" x1="0" y1="1" x2="1200" y2="1"/>
+<text class="n" x="6" y="44">(iii)</text>
+<g class="r"><text class="t" x="70" y="78">Percorso</text></g>
+<text class="note" x="1194" y="44" text-anchor="end">OGNI TAPPA SMUSSA UNO SPIGOLO</text>
+<rect class="u" x="70" y="98" width="120" height="3"/>
+
+</svg>

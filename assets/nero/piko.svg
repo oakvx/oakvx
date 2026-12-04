@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Piko writes a plan and waits for your approval before touching anything.">
+<title>Piko writes a plan and waits for your approval before touching anything.</title>
+<style>
+
+.k{font:400 15px 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace;fill:#E8E6E1;opacity:.55;letter-spacing:.08em}
+.s{font:400 24px Archivo, 'Helvetica Neue', Arial, sans-serif;fill:#E8E6E1;opacity:0;animation:f .6s forwards}
+.bx{fill:#0c0c0c;stroke:#E8E6E1;stroke-opacity:.14}
+.ok{fill:#E5243B;animation:p 2.4s 2.4s ease-in-out infinite}
+.no{fill:none;stroke:#E8E6E1;stroke-opacity:.28}
+.bt{font:600 18px Archivo, 'Helvetica Neue', Arial, sans-serif}
+.wait{fill:#FF5A68;animation:b 1.2s steps(1) infinite}
+@keyframes f{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.6}}
+@keyframes b{50%{opacity:0}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect width="1200" height="260" fill="#050505"/>
+<rect class="bx" x="1" y="1" width="1198" height="258" rx="6"/><text class="k" x="32" y="44">PIANO · IN ATTESA DI APPROVAZIONE</text><circle class="wait" cx="420" cy="39" r="5"/><text class="s" x="32" y="100" style="animation-delay:0.4s">1. apri Blocco note</text><text class="s" x="32" y="144" style="animation-delay:0.9s">2. scrivi il testo indicato</text><text class="s" x="32" y="188" style="animation-delay:1.4s">3. salva come appunti.txt</text><rect class="ok" x="900" y="160" width="130" height="48" rx="24"/><text class="bt" x="965" y="190" text-anchor="middle" fill="#050505">Approva</text><rect class="no" x="1044" y="160" width="124" height="48" rx="24"/><text class="bt" x="1106" y="190" text-anchor="middle" fill="#E8E6E1">Rifiuta</text>
+</svg>

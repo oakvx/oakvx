@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="YAG request flow: LAN key, auth, OpenAI/Anthropic adapter, per-model routing, backends.">
+<title>YAG request flow: LAN key, auth, OpenAI/Anthropic adapter, per-model routing, backends.</title>
+<style>
+
+.bx{fill:#0c0c0c;stroke:#E8E6E1;stroke-opacity:.28}
+.t{font:400 18px Archivo, 'Helvetica Neue', Arial, sans-serif;fill:#E8E6E1}
+.ln{stroke:#E8E6E1;stroke-opacity:.28;stroke-width:2}
+.pk{fill:#E5243B;animation:run 3.2s cubic-bezier(.65,0,.35,1) infinite}
+.k{font:400 14px 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace;fill:#E8E6E1;opacity:.55;letter-spacing:.08em}
+@keyframes run{0%{transform:translateX(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translateX(1080px);opacity:0}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect width="1200" height="200" fill="#050505"/>
+<text class="k" x="30" y="40">YAG — FLUSSO DI UNA RICHIESTA</text><line class="ln" x1="60" y1="120" x2="1140" y2="120"/><rect class="bx" x="30" y="96" width="170" height="48" rx="24"/><text class="t" x="115.0" y="126" text-anchor="middle">chiave LAN</text><rect class="bx" x="230" y="96" width="140" height="48" rx="24"/><text class="t" x="300.0" y="126" text-anchor="middle">auth</text><rect class="bx" x="400" y="96" width="290" height="48" rx="24"/><text class="t" x="545.0" y="126" text-anchor="middle">adattatore OpenAI / Anthropic</text><rect class="bx" x="720" y="96" width="210" height="48" rx="24"/><text class="t" x="825.0" y="126" text-anchor="middle">routing per modello</text><rect class="bx" x="960" y="96" width="210" height="48" rx="24"/><text class="t" x="1065.0" y="126" text-anchor="middle">backend 1 · 2</text><circle class="pk" cx="60" cy="168" r="6" style="animation-delay:0s"/><circle class="pk" cx="60" cy="168" r="6" style="animation-delay:1.6s"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="readelf on a PS4 payload: ELF64, FreeBSD, x86-64. Evidence or it didn't happen.">
+<title>readelf on a PS4 payload: ELF64, FreeBSD, x86-64. Evidence or it didn't happen.</title>
+<style>
+
+.m{font:400 22px 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace;opacity:0;animation:in .01s forwards}
+.bx{fill:#0c0c0c;stroke:#E8E6E1;stroke-opacity:.14}
+.d{fill:#292929}
+.cur{fill:#E5243B;animation:b 1s steps(1) infinite}
+@keyframes in{to{opacity:1}}
+@keyframes b{50%{opacity:0}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<rect width="1200" height="300" fill="#050505"/>
+<rect class="bx" x="1" y="1" width="1198" height="298" rx="6"/><circle class="d" cx="30" cy="28" r="6"/><circle class="d" cx="52" cy="28" r="6"/><circle class="d" cx="74" cy="28" r="6"/><text x="1176" y="34" text-anchor="end" style="font:400 14px 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace;fill:#E8E6E1;opacity:.5">middleManPS4 — tty</text><text class="m" x="32" y="86" fill="#E8E6E1" style="animation-delay:0.40s">$ readelf -h payload.elf</text><text class="m" x="32" y="120" fill="#FF5A68" style="animation-delay:0.95s">00000000  7f 45 4c 46 02 01 01 09</text><text class="m" x="32" y="154" fill="#E8E6E1" style="animation-delay:1.50s">Class:    ELF64</text><text class="m" x="32" y="188" fill="#E8E6E1" style="animation-delay:2.05s">OS/ABI:   FreeBSD</text><text class="m" x="32" y="222" fill="#E8E6E1" style="animation-delay:2.60s">Machine:  x86-64</text><text class="m" x="32" y="256" fill="#FF5A68" style="animation-delay:3.15s"># evidence or it didn't happen</text><rect class="cur" x="32" y="270" width="12" height="24"/>
+</svg>
