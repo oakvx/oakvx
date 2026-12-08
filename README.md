@@ -24,10 +24,10 @@
 <sub>Ultimi push · aggiornato in automatico da Actions</sub>
 
 <!-- RECENT:START -->
+- [`yag`](https://github.com/oakvx/yag) · updated 2026-12-07
 - [`oakvx.github.io`](https://github.com/oakvx/oakvx.github.io) · updated 2026-12-07
 - [`bratAnimator`](https://github.com/oakvx/bratAnimator) · updated 2026-12-05
 - [`piko`](https://github.com/oakvx/piko) · updated 2026-12-05
-- [`yag`](https://github.com/oakvx/yag) · updated 2026-12-01
 - [`synkris`](https://github.com/oakvx/synkris) · updated 2026-11-30
 <!-- RECENT:END -->
 
