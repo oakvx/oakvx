@@ -24,7 +24,7 @@
 <sub>Ultimi push · aggiornato in automatico da Actions</sub>
 
 <!-- RECENT:START -->
-- [`oakvx.github.io`](https://github.com/oakvx/oakvx.github.io) · updated 2026-12-11
+- [`oakvx.github.io`](https://github.com/oakvx/oakvx.github.io) · updated 2026-12-12
 - [`oakvxish.github.io`](https://github.com/oakvx/oakvxish.github.io) · updated 2026-12-11
 - [`yag`](https://github.com/oakvx/yag) · updated 2026-12-09
 - [`bratAnimator`](https://github.com/oakvx/bratAnimator) · updated 2026-12-09
