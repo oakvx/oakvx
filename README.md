@@ -1,154 +1,122 @@
-<div align="center">
+<a href="https://oakvx.github.io/" title="oakvx.github.io"><img src="./assets/nero/hero.svg" width="100%" alt="oakvx. Per l'anagrafe, Gabriele Lucia. Per tutti, oakvx. Faccio siti, software e grafica. Di solito funzionano al primo colpo. Di solito. Sviluppatore software in TecnoFerrari, Ingegneria Informatica a UNIMORE, Sassuolo." /></a>
 
-<a href="https://oakvx.github.io/" title="oakvx.github.io"><img src="./assets/nero/hero.svg" width="100%" alt="oakvx. — Gabriele Lucia. Faccio siti, software e grafica. Di solito funzionano al primo colpo. Di solito." /></a>
-
-<sub><a href="https://oakvx.github.io/"><b>INGRESSO</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/chi-sono/"><b>CHI SONO</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/fuori-orario/"><b>FUORI ORARIO</b></a> &nbsp;·&nbsp; <a href="mailto:gabrielelucia07@gmail.com"><b>EMAIL</b></a> &nbsp;·&nbsp; <a href="#en"><b>EN</b></a></sub>
-
-</div>
+<sub><a href="https://oakvx.github.io/"><b>INGRESSO</b></a> &nbsp;·&nbsp; <a href="#lavori"><b>LAVORI</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/chi-sono/"><b>CHI SONO</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/fuori-orario/"><b>FUORI ORARIO</b></a> &nbsp;·&nbsp; <a href="#contatti"><b>CONTATTI</b></a> &nbsp;·&nbsp; <a href="#en"><b>EN</b></a></sub>
 
 <br/>
 
 > Ho iniziato per curiosità e sono rimasto per i problemi. Mi piace capire **cosa non funziona**, sistemarlo e far finta che fosse facile. Codice e grafica, per me, sono lo stesso lavoro visto da due lati.
 >
-> <sub>— oakvx, Sassuolo</sub>
-
-<img src="./assets/nero/h-ora.svg" width="100%" alt="(i) Adesso" />
-
-- **Costruisco** [YAG](https://github.com/oakvx/yag) — un gateway AI in C17. Un indirizzo solo, tanti modelli dietro. `v0.1.0-rc.2`
-- **Costruisco** [Piko](https://github.com/oakvx/piko) — un agente locale che aspetta il tuo sì prima di toccare qualcosa. `alpha`
-- **Sviluppo** [synk](https://github.com/oakvx/synkris) — prenotazioni da WhatsApp a Google Calendar, senza doppioni. `1.2.0-rc.6`
-- **Disegno** [Brat Animator](https://github.com/oakvx/bratAnimator) — lyric video nel browser, MP4 identico all'anteprima.
-- **Smonto** [middleManPS4](https://github.com/oakvx/middleManPS4) — cosa fa davvero una PS4. Ogni risultato con la sua prova.
-- **Studio** Ingegneria Informatica a UNIMORE.
-
-<sub>Ultimi push · aggiornato in automatico da Actions</sub>
-
-<!-- RECENT:START -->
-- [`oakvx.github.io`](https://github.com/oakvx/oakvx.github.io) · updated 2026-12-18
-- [`bratAnimator`](https://github.com/oakvx/bratAnimator) · updated 2026-12-17
-- [`yag`](https://github.com/oakvx/yag) · updated 2026-12-15
-- [`oakvxish.github.io`](https://github.com/oakvx/oakvxish.github.io) · updated 2026-12-11
-- [`piko`](https://github.com/oakvx/piko) · updated 2026-12-05
-<!-- RECENT:END -->
-
-<img src="./assets/nero/h-lavori.svg" width="100%" alt="(ii) Cinque progetti. Ne avrei altri, ma questi reggono." />
-
-### `01` &nbsp; YAG · Yet Another Gateway
-<sub>INFRASTRUTTURA AI · C17 · CMake · libcurl · React · TypeScript</sub>
-
-Un gateway AI in **C17**: accesso autenticato a più backend di inferenza, adattatori compatibili OpenAI e Anthropic, routing e limiti per modello. Console React/TypeScript e client desktop opzionale.
-
-<a href="https://github.com/oakvx/yag"><img src="./assets/nero/yag-flow.svg" width="100%" alt="Flusso di una richiesta YAG: chiave LAN, auth, adattatore OpenAI/Anthropic, routing per modello, backend." /></a>
-
-<a href="https://github.com/oakvx/yag"><b>Repository →</b></a> &nbsp;·&nbsp; <a href="https://github.com/oakvx/yag/blob/main/docs/architecture/STATUS.md">Architettura e stato</a>
-
-> [!WARNING]
-> Sperimentale: compatibilità con modelli reali e sicurezza in produzione ancora in qualifica. Non esporlo a reti non fidate.
-
-### `02` &nbsp; Piko
-<sub>INFRASTRUTTURA AI · Python · FastAPI · SQLite · Ollama · Tauri</sub>
-
-Guarda l'app che hai davanti, scrive un piano con un modello Ollama locale e **clicca solo dopo la tua approvazione**. Niente cloud, niente stream dello schermo in background.
-
-<a href="https://github.com/oakvx/piko"><img src="./assets/nero/piko.svg" width="100%" alt="Piano di Piko in attesa di approvazione: apri Blocco note, scrivi il testo, salva come appunti.txt. Approva / Rifiuta." /></a>
-
-<a href="https://github.com/oakvx/piko"><b>Repository →</b></a> &nbsp;·&nbsp; <a href="https://github.com/oakvx/piko/releases">Ultima preview</a> &nbsp;<sub>· alpha, Windows x64, non per compiti sensibili</sub>
-
-### `03` &nbsp; synk
-<sub>BACKEND · Node.js · PHP · PostgreSQL 16 · Docker · Google Calendar</sub>
-
-Le persone scrivono su WhatsApp come gli pare. synk capisce cosa vogliono e lo mette in calendario. Un vincolo di esclusione GiST rende impossibile la doppia prenotazione; gli effetti su Google Calendar passano da un outbox transazionale con lease e fencing token, più una saga di compensazione.
-
-```mermaid
-flowchart LR
-    A[WhatsApp] --> B[Bot Node.js]
-    B --> C[(PostgreSQL 16)]
-    C -- "GiST: niente doppioni" --> C
-    C --> D[Outbox transazionale]
-    D -- "lease + fencing token" --> E[Google Calendar]
-    E -- errore --> F[Saga di compensazione]
-    F --> C
-```
-
-<a href="https://github.com/oakvx/synkris"><b>Repository →</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/projects/synk/">Caso studio</a> &nbsp;<sub>· release candidate di collaudo, non per dati reali</sub>
-
-### `04` &nbsp; middleManPS4
-<sub>REVERSE ENGINEERING · C · Python · ELF · Orbis OS · Ghidra</sub>
-
-Payload in C e strumenti Python (solo stdlib) per capire come si carica un payload, cosa c'è nei binari e cosa passa in rete. Diagnostica in sola lettura e analisi offline, testato su una console.
-
-<a href="https://github.com/oakvx/middleManPS4"><img src="./assets/nero/terminal.svg" width="100%" alt="readelf su un payload PS4: ELF64, FreeBSD, x86-64. Evidence or it didn't happen." /></a>
-
-<a href="https://github.com/oakvx/middleManPS4"><b>Codice, prove e roadmap →</b></a>
-
-### `05` &nbsp; Brat Animator
-<sub>DESIGN E INTERFACCE · JavaScript · Canvas 2D · WebCodecs · IndexedDB · 7.css</sub>
-
-Testi sincronizzati che diventano lyric video, tutto nel browser, dentro un desktop in stile Windows 7. Un compositor Canvas 2D guidato dai timestamp tiene allineati anteprima ed export.
-
-<a href="https://oakvx.github.io/bratAnimator/"><img src="./assets/brat-animator.png" width="100%" alt="Brat Animator" /></a>
-
-<a href="https://oakvx.github.io/bratAnimator/"><b>Provalo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/oakvx/bratAnimator">Codice</a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/projects/brat-animator/">Caso studio</a>
-
-<details>
-<summary><b>Anche:</b> Beautify, Spinotto Felice, Top Gun, sito Synkris, portfolio</summary>
+> <sub>— oakvx, Sassuolo &nbsp;·&nbsp; <a href="https://oakvx.github.io/metodo/">Come lavoro, la versione lunga →</a></sub>
 
 <br/>
 
-| | |
-| :-- | :-- |
-| [**Beautify**](https://oakvx.github.io/projects/beautify/) | Progetto di maturità: CRM multi-salone in PHP/MySQL. |
-| [**Spinotto Felice**](https://oakvx.github.io/autoOfficina/) | Demo di sito per piccole attività (fittizia). Contenuti e immagini AI di [Alberto Pecchini](https://www.albertopecchini.it). |
-| [**Top Gun Fly School**](https://oakvx.github.io/topGun/) | Landing page in un solo file (demo non ufficiale). |
-| [**Sito Synkris**](https://oakvxish.github.io/synkris.github.io/) | Sito statico del progetto, con scenari illustrativi. |
-| [**Portfolio**](https://github.com/oakvx/oakvx.github.io) | HTML/CSS/JS senza build, sistema "Nero", animazioni che si fermano se lo chiedi. |
+<a id="lavori"></a>
+<img src="./assets/nero/h-lavori.svg" width="100%" alt="01 Lavori. Quattro progetti. Ne avrei altri, ma questi reggono." />
 
-</details>
+Un assistente che lavora sul tuo PC ma chiede sempre il permesso, un editor di lyric video, una porta unica per tanti modelli AI e un po' di reverse engineering sulla PS4.
 
-<img src="./assets/nero/h-percorso.svg" width="100%" alt="(iii) Percorso. Ogni tappa smussa uno spigolo." />
+### `01` &nbsp; Piko
+<sub>AGENTE AI SUL TUO PC &nbsp;·&nbsp; Python · FastAPI · SQLite · Ollama · Tauri</sub>
+
+Un agente locale che guarda lo schermo, scrive un piano e **aspetta il tuo sì** prima di toccare qualcosa. Il modello gira in locale con Ollama: niente cloud, niente schermo mandato in giro.
+
+<a href="https://github.com/oakvx/piko"><img src="./assets/nero/piko.svg" width="100%" alt="Piano di Piko in attesa di approvazione: apri Blocco note, scrivi il testo, salva come appunti.txt. Approva / Rifiuta." /></a>
+
+<a href="https://github.com/oakvx/piko"><b>Codice →</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/projects/piko/">Caso studio</a> &nbsp;·&nbsp; <a href="https://github.com/oakvx/piko/releases">Ultima preview</a> &nbsp;<sub>· alpha, Windows x64, non per compiti sensibili</sub>
+
+### `02` &nbsp; Brat Animator
+<sub>VIDEO E GRAFICA &nbsp;·&nbsp; JavaScript · Canvas 2D · WebCodecs · IndexedDB · 7.css</sub>
+
+Testi sincronizzati che diventano lyric video, tutto nel browser, con l'**MP4 identico all'anteprima**. Un compositor Canvas 2D guidato dai timestamp tiene allineati anteprima ed export.
+
+<a href="https://oakvx.github.io/bratAnimator/"><img src="./assets/brat-editor.webp" width="100%" alt="Editor di Brat Animator: testi con timestamp a sinistra, anteprima verde brat a destra" /></a>
+
+<a href="https://oakvx.github.io/bratAnimator/"><b>Provalo →</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/projects/brat-animator/">Caso studio</a> &nbsp;·&nbsp; <a href="https://github.com/oakvx/bratAnimator">Codice</a>
+
+### `03` &nbsp; YAG
+<sub>GATEWAY PER MODELLI AI &nbsp;·&nbsp; C17 · CMake · libcurl · React · TypeScript</sub>
+
+Un gateway AI in **C17**: un indirizzo solo, tanti modelli dietro, e una console per chiavi e limiti. Adattatori compatibili OpenAI e Anthropic, instradamento e limiti per modello.
+
+<a href="https://github.com/oakvx/yag"><img src="./assets/nero/yag-flow.svg" width="100%" alt="Flusso di una richiesta YAG: chiave LAN, auth, adattatore OpenAI/Anthropic, instradamento per modello, backend." /></a>
+
+<a href="https://github.com/oakvx/yag"><b>Codice →</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/projects/yag/">Caso studio</a> &nbsp;·&nbsp; <a href="https://github.com/oakvx/yag/blob/main/docs/architecture/STATUS.md">Architettura e stato</a> &nbsp;<sub>· sperimentale, non esporlo a reti non fidate</sub>
+
+### `04` &nbsp; middleManPS4
+<sub>REVERSE ENGINEERING &nbsp;·&nbsp; C · Python · ELF · Orbis OS (PS4) · Ghidra</sub>
+
+Payload in C e strumenti Python per capire cosa fa davvero una PS4. **Ogni risultato con la sua prova**: diagnostica in sola lettura e analisi offline.
+
+<a href="https://github.com/oakvx/middleManPS4"><img src="./assets/nero/terminal.svg" width="100%" alt="readelf su un payload PS4: ELF64, FreeBSD, x86-64. Evidence or it didn't happen." /></a>
+
+<a href="https://github.com/oakvx/middleManPS4"><b>Codice, prove e roadmap →</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/projects/middleman/">Caso studio</a>
+
+<br/>
+
+<a href="https://oakvx.github.io/lavori/"><b>Tutti i lavori, compresi synk, Beautify e Spinotto Felice →</b></a> &nbsp;·&nbsp; <a href="https://github.com/oakvx?tab=repositories">Il codice è tutto su GitHub</a>
+
+<br/>
+
+<img src="./assets/nero/h-percorso.svg" width="100%" alt="02 Percorso. Da Sassuolo a Siviglia e ritorno." />
+
+La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi lavoro, studio e faccio parte di una junior enterprise.
 
 | | | |
 | :-- | :-- | :-- |
 | `01` | **2021 — 2026** | **IIS A. Volta** · Informatica e Telecomunicazioni, Sassuolo |
 | `02` | **2023 — 2026** | **Sviluppo web freelance** · siti, interfacce e SEO per attività locali |
-| `03` | **mag — giu 2025** | **Erasmus+ a Siviglia** · Starbotica, supporto IT |
+| `03` | **mag — giu 2025** | **Erasmus+ a Siviglia** · Starbotica, supporto IT e attività didattiche |
 | `04` | **ago — set 2026** | **Format SRL** · software e automazione, PLC / SQL Server |
-| `05` | **2026 — oggi** | **UNIMORE** · Ingegneria Informatica |
+| `05` | **2026 — oggi** | **UNIMORE · TecnoFerrari · JEMORE** · Ingegneria Informatica, sviluppo software, junior enterprise |
 
-<img src="./assets/nero/h-mestiere.svg" width="100%" alt="(iv) Mestiere. Le altre le imparo quando servono." />
+<br/>
+
+<img src="./assets/nero/h-mestiere.svg" width="100%" alt="03 Mestiere. Tre cose che so fare. Le altre le imparo quando servono." />
 
 | | | |
 | :-- | :-- | :-- |
-| **i. Sviluppo web** | Dal primo schizzo alla pubblicazione. | HTML · CSS · JavaScript · React · TypeScript · SEO |
-| **ii. Backend e dati** | Se funziona, nessuno se ne accorge. | Node.js · PHP · C17 · Python · PostgreSQL · MySQL · T-SQL |
-| **iii. Grafica e interfacce** | Il motivo per cui il codice, poi, si guarda volentieri. | Interfacce · contenuti social · testi animati su Canvas |
+| **Sviluppo web** | Siti e applicazioni web, dal primo schizzo alla pubblicazione. | <sub>HTML · CSS · JavaScript · SEO · pagine social aziendali<br/>In pratica: siti per officine, centri estetici e utensilerie.</sub> |
+| **Backend e dati** | Server, database, automazioni. Se funziona, nessuno se ne accorge. | <sub>Node.js · PHP · PostgreSQL · MySQL · T-SQL su SQL Server<br/>In pratica: synk, Beautify, Format SRL.</sub> |
+| **Grafica e interfacce** | Il motivo per cui il codice, poi, si guarda volentieri. | <sub>Interfacce · contenuti social · testi animati su Canvas<br/>In pratica: Brat Animator, pagine social.</sub> |
 
-<img src="./assets/nero/marquee.svg" width="100%" alt="Strumenti" />
-
-<img src="./assets/nero/h-fuori.svg" width="100%" alt="(v) Fuori orario" />
+<br/>
 
 <table><tr>
-<td width="140" valign="middle"><img src="./assets/mii/standing.gif" width="115" alt="Il mio avatar Mii, in attesa" /></td>
+<td width="120" valign="middle"><img src="./assets/mii/standing.gif" width="100" alt="Il mio avatar Mii, in attesa" /></td>
 <td valign="middle">
 
-**Lingue** · italiano · inglese C1 · spagnolo B1 · greco B1 · cinese A2<br/>
-**Console** · tre 3DS moddati, Wii U, Wii, PS4. E un Hackintosh che non c'entra niente ma funziona.<br/>
-**Principi** · local-first quando ha senso · stati espliciti · prove, non supposizioni · movimento accessibile.
-
+<b>Fuori orario</b> · cinque lingue, tre 3DS moddati, Wii U, Wii, PS4. E un Hackintosh che non c'entra niente ma funziona.<br/>
 <a href="https://oakvx.github.io/fuori-orario/"><b>Apri Fuori orario →</b></a>
 
 </td></tr></table>
 
-<details>
-<summary><b>Il mio avatar, in movimento</b></summary>
-<p align="center">
-<img src="./assets/mii/dancing.gif" width="110" alt="balla" />
-<img src="./assets/mii/laughing.gif" width="110" alt="ride" />
-<img src="./assets/mii/idlewainting.gif" width="110" alt="aspetta" />
-<img src="./assets/mii/almostfalling.gif" width="110" alt="quasi cade" />
-<img src="./assets/mii/angrystomping.gif" width="110" alt="pesta i piedi" />
-</p>
-</details>
+<br/>
+
+<img src="./assets/nero/h-sito.svg" width="100%" alt="04 Questo sito. Lo rifaccio di continuo." />
+
+Ogni modifica salvata su [oakvx.github.io](https://github.com/oakvx/oakvx.github.io), presa da GitHub ogni sei ore. Sì, certi giorni ho esagerato.
+
+<!-- SITO:START -->
+<sub><b>643</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>28</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
+
+```console
+$ git log -5 --no-merges   # oakvx.github.io, niente bot
+3865b12  2026-12-17  Prisma visto da dentro
+eba1933  2026-12-17  Prisma elastico: rotazione a molla e blocchi che inseguono la faccia
+ee9a32b  2026-12-17  Home a prisma: sezioni come facce di un prisma che ruota scorrendo
+e3f1f9a  2026-12-14  Remove blocking homepage loader and defer pond initialization
+1571160  2026-12-13  Laghetto più leggero e arbusti fioriti mossi dal vento
+```
+<!-- SITO:END -->
+
+<br/>
+
+<a id="contatti"></a>
+<a href="mailto:gabrielelucia07@gmail.com"><img src="./assets/nero/contact.svg" width="100%" alt="05 Contatti. Scrivimi. Per un lavoro, un progetto o per dirmi che il sito non ti piace." /></a>
+
+Rispondo. Non subito, ma rispondo.
+
+**[gabrielelucia07@gmail.com](mailto:gabrielelucia07@gmail.com)** &nbsp;·&nbsp; [Portfolio](https://oakvx.github.io/) &nbsp;·&nbsp; [Contatti](https://oakvx.github.io/contatti/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/oakvx/)
 
 <a id="en"></a>
 <details>
@@ -156,38 +124,21 @@ Testi sincronizzati che diventano lyric video, tutto nel browser, dentro un desk
 
 <br/>
 
-I'm **Gabriele Lucia** (oakvx), from Sassuolo, Italy: developer and graphic designer, studying Computer Engineering at UNIMORE. I make websites, software and graphics. They usually work first try. *Usually.*
+I'm **Gabriele Lucia**, known as oakvx: developer and designer from Sassuolo, Italy. Software developer at TecnoFerrari, Computer Engineering at UNIMORE. I make websites, software and graphics. They usually work on the first try. *Usually.*
 
-- [**YAG**](https://github.com/oakvx/yag) — experimental C17 AI gateway: OpenAI/Anthropic-compatible adapters, per-model routing, web console.
-- [**Piko**](https://github.com/oakvx/piko) — local-first Windows agent: plans with local Ollama, acts only after you approve.
-- [**synk**](https://github.com/oakvx/synkris) — on-premise booking: WhatsApp in, Google Calendar out, double booking impossible by constraint.
-- [**middleManPS4**](https://github.com/oakvx/middleManPS4) — PS4 payloads and offline ELF/Orbis analysis. Evidence or it didn't happen.
-- [**Brat Animator**](https://github.com/oakvx/bratAnimator) — browser-only lyric-video editor with a Windows 7 desktop.
+**Four projects.** I have others, but these hold up.
 
-Open to internships, freelance work and interesting side projects.
+- [**Piko**](https://github.com/oakvx/piko): a local agent that looks at the screen, writes a plan and waits for your yes before touching anything.
+- [**Brat Animator**](https://oakvx.github.io/bratAnimator/): synced lyrics turned into lyric videos, all in the browser, with the MP4 identical to the preview.
+- [**YAG**](https://github.com/oakvx/yag): an AI gateway in C17. One address, many models behind it, and a console for keys and limits.
+- [**middleManPS4**](https://github.com/oakvx/middleManPS4): C payloads and Python tools to find out what a PS4 really does. Every finding with its evidence.
 
-</details>
+[All work, including synk, Beautify and Spinotto Felice →](https://oakvx.github.io/en/lavori/)
 
-<details>
-<summary><b>Come è fatta questa pagina</b></summary>
-
-- Un file Markdown e una manciata di SVG animati in CSS puro, generati da `tools/gen_nero.py`. Niente JS, niente widget di terzi.
-- Stessi colori del portfolio: nero `#050505`, bianco caldo `#E8E6E1`, un solo accento cremisi `#E5243B`.
-- Se hai `prefers-reduced-motion` attivo, tutto sta fermo.
-- L'avatar è mio. Di solito sta fermo. A volte quasi cade.
+Write to me for a job, a project, or to tell me you don't like the site. I reply. Not right away, but I reply.
 
 </details>
 
 <br/>
 
-<a href="mailto:gabrielelucia07@gmail.com"><img src="./assets/nero/contact.svg" width="100%" alt="Un progetto, un lavoro o un'idea strana? Scrivimi." /></a>
-
-<div align="center">
-
-<a href="mailto:gabrielelucia07@gmail.com"><b>gabrielelucia07@gmail.com</b></a>
-
-<sub><a href="https://oakvx.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/oakvx?tab=repositories">Tutti i repository</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/oakvx/">Instagram</a></sub>
-
-<sub>© 2026 Gabriele Lucia · grafica e avatar sono opera mia</sub>
-
-</div>
+<sub>Scritto a mano. Nessun template è stato maltrattato. &nbsp;·&nbsp; Stesso sistema del portfolio: nero <code>#050505</code>, bianco caldo <code>#E8E6E1</code>, un solo accento loto <code>#EE6B9B</code>. Gli SVG li genera <code>tools/gen_nero.py</code> e stanno fermi con <code>prefers-reduced-motion</code>.<br/>© 2026 Gabriele Lucia · grafica e avatar sono opera mia</sub>
