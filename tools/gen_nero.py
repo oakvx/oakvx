@@ -15,7 +15,7 @@ style, so prefers-reduced-motion can simply switch animations off and the
 SVG shows its final frame.
 
     pip install fonttools brotli
-    python tools/gen_nero.py     # also refreshes the ?v= on the README images
+    python tools/gen_nero.py     # writes name.<hash>.svg and points README.md at them
 """
 import base64
 import hashlib
@@ -134,18 +134,29 @@ BASE = f"""
 """
 
 
+FILES = {}  # svg stem -> file written this run
+
+
 def svg(name, w, h, title, style, body, fonts=("Nero Sans", "Nero Mono")):
     text = plain(body) + title
     faces = "\n".join(font_face(f, text) for f in fonts)
-    (OUT / name).write_text(
+    doc = (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(title)}">\n'
         f"<title>{esc(title)}</title>\n<defs>{GRANA}</defs>\n"
         f"<style>\n{faces}\n{BASE}\n{style}\n{CALM}\n</style>\n"
-        f'<rect width="{w}" height="{h}" fill="{NERO}"/>\n{body}\n</svg>\n',
-        encoding="utf-8",
-    )
-    kb = (OUT / name).stat().st_size / 1024
-    print(f"{name:<14} {kb:6.1f} KB")
+        f'<rect width="{w}" height="{h}" fill="{NERO}"/>\n{body}\n</svg>\n'
+    ).encode()
+    # the content hash goes in the file name: GitHub sends README images to
+    # raw.githubusercontent.com without any ?query, and that URL stays cached
+    # for minutes, so only a new name makes a regenerated SVG show up at once
+    stem = name.removesuffix(".svg")
+    out = OUT / f"{stem}.{hashlib.sha256(doc).hexdigest()[:8]}.svg"
+    for old in [OUT / name, *OUT.glob(f"{stem}.????????.svg")]:
+        if old != out and old.exists():
+            old.unlink()
+    out.write_bytes(doc)
+    FILES[stem] = out.name
+    print(f"{out.name:<24} {len(doc) / 1024:6.1f} KB")
 
 
 # ---------------------------------------------------------------- pencil
@@ -398,24 +409,19 @@ def contact():
 
 
 def version_readme():
-    """Put a content hash on every ./assets/nero/*.svg link in README.md.
-
-    The image URLs on GitHub never change, so browsers keep showing the old
-    SVG after a regeneration; a new ?v= makes them fetch the new one.
-    """
+    """Point every ./assets/nero/<stem>[.<hash>].svg[?v=...] link in README.md
+    at the file this run wrote."""
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
 
     def tag(m):
-        f = OUT / m.group(1)
-        if not f.exists():
-            return m.group(0)
-        return f"./assets/nero/{m.group(1)}?v={hashlib.sha256(f.read_bytes()).hexdigest()[:8]}"
+        name = FILES.get(m.group(1))
+        return f"./assets/nero/{name}" if name else m.group(0)
 
-    new = re.sub(r"\./assets/nero/([\w-]+\.svg)(?:\?v=[0-9a-f]+)?", tag, text)
+    new = re.sub(r"\./assets/nero/([\w-]+?)(?:\.[0-9a-f]{8})?\.svg(?:\?v=[0-9a-f]+)?", tag, text)
     if new != text:
         readme.write_text(new, encoding="utf-8")
-        print("README.md      image versions updated")
+        print("README.md                image links updated")
 
 
 def main():

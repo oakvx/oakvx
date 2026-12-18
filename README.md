@@ -1,4 +1,4 @@
-<a href="https://oakvx.github.io/" title="oakvx.github.io"><img src="./assets/nero/hero.svg?v=7ced0110" width="100%" alt="oakvx., sopra il laghetto del sito con koi, papere e ninfee. Per l'anagrafe, Gabriele Lucia. Per tutti, oakvx. Faccio siti, software e grafica. Di solito funzionano al primo colpo. Di solito. Sviluppatore software in TecnoFerrari, Ingegneria Informatica a UNIMORE, Sassuolo." /></a>
+<a href="https://oakvx.github.io/" title="oakvx.github.io"><img src="./assets/nero/hero.6d3a4638.svg" width="100%" alt="oakvx., sopra il laghetto del sito con koi, papere e ninfee. Per l'anagrafe, Gabriele Lucia. Per tutti, oakvx. Faccio siti, software e grafica. Di solito funzionano al primo colpo. Di solito. Sviluppatore software in TecnoFerrari, Ingegneria Informatica a UNIMORE, Sassuolo." /></a>
 
 <sub><a href="https://oakvx.github.io/"><b>INGRESSO</b></a> &nbsp;·&nbsp; <a href="#lavori"><b>LAVORI</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/chi-sono/"><b>CHI SONO</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/fuori-orario/"><b>FUORI ORARIO</b></a> &nbsp;·&nbsp; <a href="#contatti"><b>CONTATTI</b></a> &nbsp;·&nbsp; <a href="#en"><b>EN</b></a></sub>
 
@@ -11,7 +11,7 @@
 <br/>
 
 <a id="lavori"></a>
-<img src="./assets/nero/h-lavori.svg?v=c9f2805e" width="100%" alt="01 Lavori. Quattro progetti. Ne avrei altri, ma questi reggono." />
+<img src="./assets/nero/h-lavori.4d2dc18e.svg" width="100%" alt="01 Lavori. Quattro progetti. Ne avrei altri, ma questi reggono." />
 
 Un assistente che lavora sul tuo PC ma chiede sempre il permesso, un editor di lyric video, una porta unica per tanti modelli AI e un po' di reverse engineering sulla PS4.
 
@@ -20,7 +20,7 @@ Un assistente che lavora sul tuo PC ma chiede sempre il permesso, un editor di l
 
 Un agente locale che guarda lo schermo, scrive un piano e **aspetta il tuo sì** prima di toccare qualcosa. Il modello gira in locale con Ollama: niente cloud, niente schermo mandato in giro.
 
-<a href="https://github.com/oakvx/piko"><img src="./assets/nero/piko.svg?v=4be061e4" width="100%" alt="Piano di Piko in attesa di approvazione: apri Blocco note, scrivi il testo, salva come appunti.txt. Approva / Rifiuta." /></a>
+<a href="https://github.com/oakvx/piko"><img src="./assets/nero/piko.f4818d0f.svg" width="100%" alt="Piano di Piko in attesa di approvazione: apri Blocco note, scrivi il testo, salva come appunti.txt. Approva / Rifiuta." /></a>
 
 <a href="https://github.com/oakvx/piko"><b>Codice →</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/projects/piko/">Caso studio</a> &nbsp;·&nbsp; <a href="https://github.com/oakvx/piko/releases">Ultima preview</a> &nbsp;<sub>· alpha, Windows x64, non per compiti sensibili</sub>
 
@@ -38,7 +38,7 @@ Testi sincronizzati che diventano lyric video, tutto nel browser, con l'**MP4 id
 
 Un gateway AI in **C17**: un indirizzo solo, tanti modelli dietro, e una console per chiavi e limiti. Adattatori compatibili OpenAI e Anthropic, instradamento e limiti per modello.
 
-<a href="https://github.com/oakvx/yag"><img src="./assets/nero/yag-flow.svg?v=f68ad673" width="100%" alt="Flusso di una richiesta YAG: chiave LAN, auth, adattatore OpenAI/Anthropic, instradamento per modello, backend." /></a>
+<a href="https://github.com/oakvx/yag"><img src="./assets/nero/yag-flow.37cd09a5.svg" width="100%" alt="Flusso di una richiesta YAG: chiave LAN, auth, adattatore OpenAI/Anthropic, instradamento per modello, backend." /></a>
 
 <a href="https://github.com/oakvx/yag"><b>Codice →</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/projects/yag/">Caso studio</a> &nbsp;·&nbsp; <a href="https://github.com/oakvx/yag/blob/main/docs/architecture/STATUS.md">Architettura e stato</a> &nbsp;<sub>· sperimentale, non esporlo a reti non fidate</sub>
 
@@ -47,7 +47,7 @@ Un gateway AI in **C17**: un indirizzo solo, tanti modelli dietro, e una console
 
 Payload in C e strumenti Python per capire cosa fa davvero una PS4. **Ogni risultato con la sua prova**: diagnostica in sola lettura e analisi offline.
 
-<a href="https://github.com/oakvx/middleManPS4"><img src="./assets/nero/terminal.svg?v=827eabe6" width="100%" alt="readelf su un payload PS4: ELF64, FreeBSD, x86-64. Evidence or it didn't happen." /></a>
+<a href="https://github.com/oakvx/middleManPS4"><img src="./assets/nero/terminal.b490338f.svg" width="100%" alt="readelf su un payload PS4: ELF64, FreeBSD, x86-64. Evidence or it didn't happen." /></a>
 
 <a href="https://github.com/oakvx/middleManPS4"><b>Codice, prove e roadmap →</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/projects/middleman/">Caso studio</a>
 
@@ -57,7 +57,7 @@ Payload in C e strumenti Python per capire cosa fa davvero una PS4. **Ogni risul
 
 <br/>
 
-<img src="./assets/nero/h-percorso.svg?v=7f7a208d" width="100%" alt="02 Percorso. Da Sassuolo a Siviglia e ritorno." />
+<img src="./assets/nero/h-percorso.6ef351f0.svg" width="100%" alt="02 Percorso. Da Sassuolo a Siviglia e ritorno." />
 
 La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi lavoro, studio e faccio parte di una junior enterprise.
 
@@ -71,7 +71,7 @@ La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi l
 
 <br/>
 
-<img src="./assets/nero/h-mestiere.svg?v=881e5072" width="100%" alt="03 Mestiere. Tre cose che so fare. Le altre le imparo quando servono." />
+<img src="./assets/nero/h-mestiere.06b7fb71.svg" width="100%" alt="03 Mestiere. Tre cose che so fare. Le altre le imparo quando servono." />
 
 | | | |
 | :-- | :-- | :-- |
@@ -92,7 +92,7 @@ La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi l
 
 <br/>
 
-<img src="./assets/nero/h-sito.svg?v=28ed1376" width="100%" alt="04 Questo sito. Lo rifaccio di continuo." />
+<img src="./assets/nero/h-sito.dccded61.svg" width="100%" alt="04 Questo sito. Lo rifaccio di continuo." />
 
 Ogni modifica salvata su [oakvx.github.io](https://github.com/oakvx/oakvx.github.io), presa da GitHub ogni sei ore. Sì, certi giorni ho esagerato.
 
@@ -112,7 +112,7 @@ e3f1f9a  2026-12-14  Remove blocking homepage loader and defer pond initializati
 <br/>
 
 <a id="contatti"></a>
-<a href="mailto:gabrielelucia07@gmail.com"><img src="./assets/nero/contact.svg?v=b24ab789" width="100%" alt="05 Contatti. Scrivimi. Per un lavoro, un progetto o per dirmi che il sito non ti piace." /></a>
+<a href="mailto:gabrielelucia07@gmail.com"><img src="./assets/nero/contact.55abf3e6.svg" width="100%" alt="05 Contatti. Scrivimi. Per un lavoro, un progetto o per dirmi che il sito non ti piace." /></a>
 
 Rispondo. Non subito, ma rispondo.
 
