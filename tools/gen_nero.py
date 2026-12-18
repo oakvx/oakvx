@@ -15,9 +15,10 @@ style, so prefers-reduced-motion can simply switch animations off and the
 SVG shows its final frame.
 
     pip install fonttools brotli
-    python tools/gen_nero.py
+    python tools/gen_nero.py     # also refreshes the ?v= on the README images
 """
 import base64
+import hashlib
 import html
 import io
 import math
@@ -69,7 +70,8 @@ def font_file(family):
 
 
 def font_face(family, text):
-    font = TTFont(font_file(family))
+    # no timestamp refresh: same input, same bytes, same ?v= in the README
+    font = TTFont(font_file(family), recalcTimestamp=False)
     opts = subset.Options()
     opts.flavor = "woff2"
     opts.layout_features = ["kern", "liga", "calt"]
@@ -369,6 +371,27 @@ def contact():
     svg("contact.svg", w, h, "Scrivimi. Per un lavoro, un progetto o per dirmi che il sito non ti piace.", style, body)
 
 
+def version_readme():
+    """Put a content hash on every ./assets/nero/*.svg link in README.md.
+
+    The image URLs on GitHub never change, so browsers keep showing the old
+    SVG after a regeneration; a new ?v= makes them fetch the new one.
+    """
+    readme = ROOT / "README.md"
+    text = readme.read_text(encoding="utf-8")
+
+    def tag(m):
+        f = OUT / m.group(1)
+        if not f.exists():
+            return m.group(0)
+        return f"./assets/nero/{m.group(1)}?v={hashlib.sha256(f.read_bytes()).hexdigest()[:8]}"
+
+    new = re.sub(r"\./assets/nero/([\w-]+\.svg)(?:\?v=[0-9a-f]+)?", tag, text)
+    if new != text:
+        readme.write_text(new, encoding="utf-8")
+        print("README.md      image versions updated")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     hero()
@@ -380,6 +403,7 @@ def main():
     ]:
         heading(*a)
     piko(); flow(); terminal(); contact()
+    version_readme()
 
 
 if __name__ == "__main__":
