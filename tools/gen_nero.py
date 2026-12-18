@@ -227,13 +227,39 @@ def hero():
 .fatti{{font:400 16px {MONO};fill:{BIANCO};fill-opacity:.6;letter-spacing:.04em}}
 .fatti tspan.s{{fill:{LOTO}}}
 .mano{{font:400 40px {MANO};fill:{BIANCO}}}
+.ombra{{filter:url(#ombra)}}
+.acqua{{animation:deriva 18s ease-in-out infinite alternate}}
+.onda{{fill:none;stroke:{BIANCO};stroke-width:1.5;opacity:0;transform-box:fill-box;transform-origin:center;
+  animation:onda 4.8s cubic-bezier(.2,.6,.3,1) infinite}}
+@keyframes deriva{{from{{transform:none}}to{{transform:translate(-14px,-6px) scale(1.025)}}}}
+@keyframes onda{{0%{{opacity:0;transform:scale(.15)}}12%{{opacity:.55}}100%{{opacity:0;transform:scale(1)}}}}
 """
+    # the pond of oakvx.github.io, one frame of it (assets/nero/lago.jpg), behind the name;
+    # a veil darkens it towards the bottom so the lines below sit on black, as on the site
+    lago = base64.b64encode((OUT / "lago.jpg").read_bytes()).decode()
+    onde = "".join(
+        f'<ellipse class="onda" cx="{x}" cy="{y}" rx="{r}" ry="{r * .62:.0f}" style="animation-delay:{d}s"/>'
+        for x, y, r, d in ((215, 132, 70, .4), (1080, 262, 84, 2.0), (612, 206, 60, 3.3), (430, 300, 52, 1.2))
+    )
     body = f"""
+<defs>
+<linearGradient id="velo" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="{NERO}" stop-opacity=".55"/><stop offset=".2" stop-color="{NERO}" stop-opacity=".12"/>
+<stop offset=".5" stop-color="{NERO}" stop-opacity=".2"/><stop offset=".68" stop-color="{NERO}" stop-opacity=".9"/>
+<stop offset=".76" stop-color="{NERO}"/></linearGradient>
+<filter id="ombra" x="-10%" y="-20%" width="120%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="{NERO}" flood-opacity=".55"/></filter>
+<clipPath id="bordo"><rect width="{w}" height="{h}"/></clipPath>
+</defs>
+<g clip-path="url(#bordo)" aria-hidden="true">
+<image class="acqua" href="data:image/jpeg;base64,{lago}" x="-10" y="-6" width="{w + 20}" height="{h + 12}" preserveAspectRatio="xMidYMid slice"/>
+{onde}
+<rect width="{w}" height="{h}" fill="url(#velo)"/>
+</g>
 <text class="meta" x="60" y="52">GABRIELE LUCIA — SVILUPPO E DESIGN</text>
 <text class="meta" x="1140" y="52" text-anchor="end">SASSUOLO · 44.53° N — 10.78° E</text>
 <line class="ln" x1="60" y1="72" x2="1140" y2="72"/>
-<text class="big" x="{x0}" y="{base}">{spans}<tspan class="l dot" style="animation-delay:.6s">.</tspan></text>
-<g class="in" style="animation-delay:1.3s">
+<text class="big ombra" x="{x0}" y="{base}">{spans}<tspan class="l dot" style="animation-delay:.6s">.</tspan></text>
+<g class="in ombra" style="animation-delay:1.3s">
 <text class="mano" transform="translate({nx} {ny}) rotate(-4)"><tspan x="0" y="0">Per l’anagrafe, Gabriele Lucia.</tspan><tspan x="22" y="40">Per tutti, oakvx.</tspan></text>
 </g>
 {arrow([(nx + 330, ny + 52), (nx + 360, ny + 110), (end + 90, ny + 168)], "freccia", 1.6)}

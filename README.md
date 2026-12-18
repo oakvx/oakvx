@@ -1,4 +1,4 @@
-<a href="https://oakvx.github.io/" title="oakvx.github.io"><img src="./assets/nero/hero.svg?v=7acde760" width="100%" alt="oakvx. Per l'anagrafe, Gabriele Lucia. Per tutti, oakvx. Faccio siti, software e grafica. Di solito funzionano al primo colpo. Di solito. Sviluppatore software in TecnoFerrari, Ingegneria Informatica a UNIMORE, Sassuolo." /></a>
+<a href="https://oakvx.github.io/" title="oakvx.github.io"><img src="./assets/nero/hero.svg?v=7ced0110" width="100%" alt="oakvx., sopra il laghetto del sito con koi, papere e ninfee. Per l'anagrafe, Gabriele Lucia. Per tutti, oakvx. Faccio siti, software e grafica. Di solito funzionano al primo colpo. Di solito. Sviluppatore software in TecnoFerrari, Ingegneria Informatica a UNIMORE, Sassuolo." /></a>
 
 <sub><a href="https://oakvx.github.io/"><b>INGRESSO</b></a> &nbsp;·&nbsp; <a href="#lavori"><b>LAVORI</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/chi-sono/"><b>CHI SONO</b></a> &nbsp;·&nbsp; <a href="https://oakvx.github.io/fuori-orario/"><b>FUORI ORARIO</b></a> &nbsp;·&nbsp; <a href="#contatti"><b>CONTATTI</b></a> &nbsp;·&nbsp; <a href="#en"><b>EN</b></a></sub>
 
