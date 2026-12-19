@@ -97,15 +97,15 @@ La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi l
 Ogni modifica salvata su [oakvx.github.io](https://github.com/oakvx/oakvx.github.io), presa da GitHub ogni sei ore. Sì, certi giorni ho esagerato.
 
 <!-- SITO:START -->
-<sub><b>646</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>29</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
+<sub><b>651</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>29</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
 
 ```console
 $ git log -5 --no-merges   # oakvx.github.io, niente bot
+97de803  2026-12-19  TecnoFerrari: sviluppo di componenti in Blazor e C#, senza dettagli riservati
+329e7f1  2026-12-19  Rifiniture: badge C# senza frasi non verificate, spaziature della scheda, controllo browser senza numerazione romana (tolta dal sito)
+1f27802  2026-12-19  TecnoFerrari in primo piano nel CV e in Chi sono
 3865b12  2026-12-17  Prisma visto da dentro
 eba1933  2026-12-17  Prisma elastico: rotazione a molla e blocchi che inseguono la faccia
-ee9a32b  2026-12-17  Home a prisma: sezioni come facce di un prisma che ruota scorrendo
-e3f1f9a  2026-12-14  Remove blocking homepage loader and defer pond initialization
-1571160  2026-12-13  Laghetto più leggero e arbusti fioriti mossi dal vento
 ```
 <!-- SITO:END -->
 
