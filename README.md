@@ -97,15 +97,15 @@ La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi l
 Ogni modifica salvata su [oakvx.github.io](https://github.com/oakvx/oakvx.github.io), presa da GitHub ogni sei ore. Sì, certi giorni ho esagerato.
 
 <!-- SITO:START -->
-<sub><b>675</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>31</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
+<sub><b>683</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>32</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
 
 ```console
 $ git log -5 --no-merges   # oakvx.github.io, niente bot
-16027cb  2026-12-20  Home: via «Sassuolo» dalla presentazione, nomi dei progetti alla stessa misura in pila
-8ca7555  2026-12-20  Pagine a nastro: il rimedio alle schede spezzate scatta solo se una scheda si spezza davvero
-90f7170  2026-12-19  Laghetto: il freno alle gocce guarda anche la pendenza, non solo l'altezza
-c18ad13  2026-12-19  Coerenza: il gioco e il terminale dicono quello che dice il CV
-47c913c  2026-12-19  Gioco: normali e ARM originali; i mobili partono dopo l'essenziale
+605634a  2026-12-22  CV: TecnoFerrari, full stack developer
+71a2a09  2026-12-22  CV: testata col laghetto, introduzione dal sito, testi asciutti, JEMORE da novembre 2026
+babea6c  2026-12-22  CV: ruolo in JEMORE, ricerca e sviluppo in TecnoFerrari, demo Spinotto Felice
+5120760  2026-12-22  CV: frase su Beautify più chiara, rotte di yag corrette in inglese
+251e3e8  2026-12-22  CV: righe finali senza parole isolate
 ```
 <!-- SITO:END -->
 
