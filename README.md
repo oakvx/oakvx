@@ -97,15 +97,15 @@ La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi l
 Ogni modifica salvata su [oakvx.github.io](https://github.com/oakvx/oakvx.github.io), presa da GitHub ogni sei ore. Sì, certi giorni ho esagerato.
 
 <!-- SITO:START -->
-<sub><b>683</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>32</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
+<sub><b>695</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>32</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
 
 ```console
 $ git log -5 --no-merges   # oakvx.github.io, niente bot
-605634a  2026-12-22  CV: TecnoFerrari, full stack developer
-71a2a09  2026-12-22  CV: testata col laghetto, introduzione dal sito, testi asciutti, JEMORE da novembre 2026
-babea6c  2026-12-22  CV: ruolo in JEMORE, ricerca e sviluppo in TecnoFerrari, demo Spinotto Felice
-5120760  2026-12-22  CV: frase su Beautify più chiara, rotte di yag corrette in inglese
-251e3e8  2026-12-22  CV: righe finali senza parole isolate
+8dc5ba5  2026-12-22  Laghetto più leggero, Magazzino rifatto e home fluida sui computer lenti
+1e1ec5c  2026-12-22  Laghetto: di nuovo visibile, import di Three.js corretto in oggetti.js
+8721b60  2026-12-22  Laghetto: portal gun, piede di porco, koi con un nome e cosa sto ascoltando
+20f5e5e  2026-12-22  Laghetto: il tempo vero di Sassuolo e le briciole ai koi
+b9be92c  2026-12-22  Casi studio, testata e card TikTok: via sovrapposizioni e sbordi
 ```
 <!-- SITO:END -->
 
