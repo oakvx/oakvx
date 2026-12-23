@@ -97,15 +97,15 @@ La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi l
 Ogni modifica salvata su [oakvx.github.io](https://github.com/oakvx/oakvx.github.io), presa da GitHub ogni sei ore. Sì, certi giorni ho esagerato.
 
 <!-- SITO:START -->
-<sub><b>698</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>33</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
+<sub><b>711</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>33</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
 
 ```console
 $ git log -5 --no-merges   # oakvx.github.io, niente bot
-8dc5ba5  2026-12-22  Laghetto più leggero, Magazzino rifatto e home fluida sui computer lenti
-1e1ec5c  2026-12-22  Laghetto: di nuovo visibile, import di Three.js corretto in oggetti.js
-8721b60  2026-12-22  Laghetto: portal gun, piede di porco, koi con un nome e cosa sto ascoltando
-20f5e5e  2026-12-22  Laghetto: il tempo vero di Sassuolo e le briciole ai koi
-b9be92c  2026-12-22  Casi studio, testata e card TikTok: via sovrapposizioni e sbordi
+a29c71c  2026-12-23  Home: i link del prisma tornano cliccabili
+8c224f0  2026-12-23  Sistema le sette pagine dei progetti
+756924f  2026-12-23  CV: al vecchio indirizzo c'è la nuova versione inglese
+48e05b1  2026-12-23  Il sito rimanda al CV nella lingua della pagina
+d0efbca  2026-12-23  CV: LinkedIn nei contatti e progetto di prova in JEMORE
 ```
 <!-- SITO:END -->
 
