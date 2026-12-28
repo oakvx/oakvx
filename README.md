@@ -97,15 +97,15 @@ La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi l
 Ogni modifica salvata su [oakvx.github.io](https://github.com/oakvx/oakvx.github.io), presa da GitHub ogni sei ore. Sì, certi giorni ho esagerato.
 
 <!-- SITO:START -->
-<sub><b>731</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>38</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
+<sub><b>748</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>38</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
 
 ```console
 $ git log -5 --no-merges   # oakvx.github.io, niente bot
-a29c71c  2026-12-23  Home: i link del prisma tornano cliccabili
-8c224f0  2026-12-23  Sistema le sette pagine dei progetti
-756924f  2026-12-23  CV: al vecchio indirizzo c'è la nuova versione inglese
-48e05b1  2026-12-23  Il sito rimanda al CV nella lingua della pagina
-d0efbca  2026-12-23  CV: LinkedIn nei contatti e progetto di prova in JEMORE
+234bfff  2026-12-27  Testi più leggibili sull'acqua e foglio di stile del Magazzino più leggero
+eceaac6  2026-12-27  Archivio, casi minori e pagine a fondo sito sul laghetto
+c4fa7e4  2026-12-27  Chi sono e Fuori orario sul laghetto
+0afce19  2026-12-27  Via la vecchia Home: prisma, demo e testi che nessuna pagina usa più
+803630e  2026-12-27  Contrasto misurato sull'acqua
 ```
 <!-- SITO:END -->
 
