@@ -97,15 +97,15 @@ La scuola, i primi clienti, l'Erasmus in Spagna, le macchine industriali. Oggi l
 Ogni modifica salvata su [oakvx.github.io](https://github.com/oakvx/oakvx.github.io), presa da GitHub ogni sei ore. Sì, certi giorni ho esagerato.
 
 <!-- SITO:START -->
-<sub><b>750</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>38</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
+<sub><b>756</b> modifiche dal 4 nov 2026 &nbsp;·&nbsp; <b>39</b> giorni di lavoro &nbsp;·&nbsp; giorno record <b>206</b>, il 27 nov 2026</sub>
 
 ```console
 $ git log -5 --no-merges   # oakvx.github.io, niente bot
+e54d9aa  2026-12-29  Software engineer in TecnoFerrari e via Sassuolo dalla testata
+a3de32d  2026-12-29  Torna il sito di prima dell'overhaul
 234bfff  2026-12-27  Testi più leggibili sull'acqua e foglio di stile del Magazzino più leggero
 eceaac6  2026-12-27  Archivio, casi minori e pagine a fondo sito sul laghetto
 c4fa7e4  2026-12-27  Chi sono e Fuori orario sul laghetto
-0afce19  2026-12-27  Via la vecchia Home: prisma, demo e testi che nessuna pagina usa più
-803630e  2026-12-27  Contrasto misurato sull'acqua
 ```
 <!-- SITO:END -->
 
